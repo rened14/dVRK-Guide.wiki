@@ -54,4 +54,4 @@ This picture is of Joint 5. The label is aligned at the zero hash mark with the 
 ![](https://user-images.githubusercontent.com/27034262/62221917-76184a80-b380-11e9-808c-0c670683224d.jpg)
 These three images display what the transparent labels look like. They are reinforced with tape as shown.
 
-[Project Presentation](files/project-presentation.pdf "Project Presentation PDF")
+[PSM 1 Labels](https://github.com/rened14/Bitcamp/files/3453145/PSM_1_Labels.pdf)
