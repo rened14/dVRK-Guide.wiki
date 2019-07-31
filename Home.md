@@ -6,22 +6,14 @@ Procedure:
 
 PSM 1 and 2
 
-Joints 1, 2, and 5
-1. Print out the "file" and print out the document on either letter size paper or gloss white/ clear polyester sheets.
-2. Cut out the label for the joint you are marking.
-3. Align the zero degree measurement with the indented line already on the joint as shown in the images below.
-4. Either tape on the paper or stick on the sheets in that location.
-
-Joints 3 and 4
-1. Print out the "file" and print out the document on either letter size paper or gloss white/ clear polyester sheets.
-2. Cut out the label for the joint you are marking but don't cut out the divots entirely.
-3. Cut down the sides of the divots until you reach the solid black line as shown in the images below
-4. Fold the remaining paper over as shown.
-5. Cut away the remaining paper as shown.
+1. Open the PSM 1 and PSM 2 Labels at the bottom of this page and print out the document on either letter size paper or glossy white/ clear polyester sheets (glossy white sheets are preffered).
+2. Check that the box at the bottom of the document measures 20 cm.
+3. Cut out the label for the joint you are marking.
+4. Align the zero degree measurement with the indented line already on the joint as shown in the images below.
+5. Either tape on the paper or stick on the sheets in that location (if you are using the glossy sheets, reinforce them by taping them down).
 
 ECM
 
-Joints 1, 2, and 3
 1. Print out the "file" and print out the document on either letter size paper or gloss white/ clear polyester sheets.
 2. Cut out the label for the joint you are marking.
 3. Align the zero degree measurement with the indented line already on the joint as shown in the images below.
@@ -54,4 +46,4 @@ This picture is of Joint 5. The label is aligned at the zero hash mark with the 
 ![](https://user-images.githubusercontent.com/27034262/62221917-76184a80-b380-11e9-808c-0c670683224d.jpg)
 These three images display what the transparent labels look like. They are reinforced with tape as shown.
 
-[PSM 1 Labels](https://github.com/rened14/Bitcamp/files/3453202/PSM_1_Labels.pdf)
+[PSM 1 Labels](https://github.com/rened14/Bitcamp/files/3453289/PSM_1_Labels.pdf)
