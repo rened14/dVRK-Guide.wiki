@@ -15,9 +15,10 @@ PSM 1 and 2
 ECM
 
 1. Print out the "file" and print out the document on either letter size paper or gloss white/ clear polyester sheets.
-2. Cut out the label for the joint you are marking.
-3. Align the zero degree measurement with the indented line already on the joint as shown in the images below.
-4. Either tape on the paper or stick on the sheets in that location.
+2. Check that the box at the bottom of the document measures 20 cm.
+3. Cut out the label for the joint you are marking.
+4. Align the zero degree measurement with the indented line already on the joint as shown in the images below.
+5. Either tape on the paper or stick on the sheets in that location.
 
 ![](https://user-images.githubusercontent.com/27034262/62220656-67c92f00-b37e-11e9-983e-355b586af8dc.jpg)
 
