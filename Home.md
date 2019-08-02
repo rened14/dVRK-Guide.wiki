@@ -6,7 +6,7 @@ Procedure:
 
 PSM 1 and 2
 
-1. Open the PSM 1 and PSM 2 Labels at the bottom of this page and print out the document on either letter size paper or glossy white/ clear polyester sheets (glossy white sheets are preffered).
+1. Open the PSM 1 and PSM 2 Labels at the bottom of this page and print out the document on either letter size paper or glossy white/ clear polyester sheets (glossy white sheets are preferred).
 2. Check that the box at the bottom of the document measures 20 cm.
 3. Cut out the label for the joint you are marking.
 4. Align the zero degree measurement with the indented line already on the joint as shown in the images below.
