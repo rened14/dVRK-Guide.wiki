@@ -50,3 +50,5 @@ These three images display what the transparent labels look like. They are reinf
 [PSM 1 Labels](https://github.com/rened14/Bitcamp/files/3453289/PSM_1_Labels.pdf)
 
 [PSM 2 Labels](https://github.com/rened14/Bitcamp/files/3453778/PSM_2_Labels.pdf)
+
+[ECM Labels](https://github.com/rened14/Bitcamp/files/3468139/ECM_Labels.pdf)
